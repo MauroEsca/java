@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Desafío — Calculando el total</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Carrito de Compras</h1>
+
+    <section class="producto" aria-label="Producto">
+      <p>Producto: <strong>Notebook</strong></p>
+
+      <p>Precio Unitario: <span id="precio" data-precio="50000">50.000</span> CLP</p>
+
+      <div class="cantidad-control" role="group" aria-label="Control de cantidad">
+        <button id="btnMenos" aria-label="Disminuir cantidad">-</button>
+        <span id="cantidad" aria-live="polite">1</span>
+        <button id="btnMas" aria-label="Aumentar cantidad">+</button>
+      </div>
+
+      <p>Total a pagar: <span id="total" aria-live="polite">50.000 CLP</span></p>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
